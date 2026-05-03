@@ -1,0 +1,15 @@
+{
+  "name": "stickergod-omega-web",
+  "version": "1.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "express": "latest",
+    "qrcode-terminal": "latest",
+    "sharp": "latest",
+    "fluent-ffmpeg": "latest",
+    "axios": "latest",
+    "socket.io": "latest"
+  }
+}
